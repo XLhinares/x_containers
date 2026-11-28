@@ -3,8 +3,8 @@ import "package:flutter/material.dart";
 import "../../x_containers.dart";
 
 @Deprecated(
-    "Depecrated due to unclear name; use [XButton] instead. Will be removed in a future release")
-
+  "Depecrated due to unclear name; use [XButton] instead. Will be removed in a future release",
+)
 /// A tap-able custom container with ink properties.
 ///
 /// It has the same properties as a regular container with the exception the some
@@ -149,36 +149,31 @@ class XButton extends StatelessWidget {
     void Function()? onLongPress,
     bool? enableSplash,
     Color? splashColor,
-  }) =>
-      XButton(
-        key: key,
-        // color
-        color: color,
-        gradient: gradient,
-        shadowColor: shadowColor,
-        enableShadow: enableShadow,
-        // shape
-        borderRadius: borderRadius,
-        borderDecoration: borderDecoration,
-        alignment: alignment,
-        // layout
-        padding: padding,
-        margin: margin,
-        constraints: constraints,
-        width: width,
-        height: height,
-        // interactions
-        onTap: onTap,
-        onLongPress: onLongPress,
-        enableSplash: enableSplash,
-        splashColor: splashColor,
-        // child
-        child: Text(
-          text,
-          style: textStyle,
-          textAlign: textAlign,
-        ),
-      );
+  }) => XButton(
+    key: key,
+    // color
+    color: color,
+    gradient: gradient,
+    shadowColor: shadowColor,
+    enableShadow: enableShadow,
+    // shape
+    borderRadius: borderRadius,
+    borderDecoration: borderDecoration,
+    alignment: alignment,
+    // layout
+    padding: padding,
+    margin: margin,
+    constraints: constraints,
+    width: width,
+    height: height,
+    // interactions
+    onTap: onTap,
+    onLongPress: onLongPress,
+    enableSplash: enableSplash,
+    splashColor: splashColor,
+    // child
+    child: Text(text, style: textStyle, textAlign: textAlign),
+  );
 
   // BUILD =====================================================================
 
@@ -199,6 +194,7 @@ class XButton extends StatelessWidget {
         // A tappable InkWell
         child: InkWell(
           onTap: onTap,
+          onLongPress: onLongPress,
           splashColor: _enableSplash
               ? (splashColor ?? Theme.of(context).splashColor)
               : Colors.transparent,
