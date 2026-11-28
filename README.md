@@ -155,4 +155,5 @@ All these are explained below.
 
 ## **Additional information**
 
-This is my first package, feel free to check the github to add or ask any info you'd like, or give advice!
+- The code still relies on `package:flutter/material.dart` because the `get` package hasn't migrated to `material_ui`. For that reason, there is a lint rule to ignore deprecated member use.
+- This is my first package, feel free to check the github to add or ask any info you'd like, or give advice!

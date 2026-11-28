@@ -1,3 +1,9 @@
+## 1.3.1
+
+- x_button: lint and fix missing `onLongPress` property
+- readme: lint and fix typo
+- scripts: add `new_version.sh` to ease versioning
+
 ## 1.3.0
 
 - :sparkles: Added `XContainer.text` to quickly generate boxes with text.
@@ -13,11 +19,11 @@
 
 ## 1.2.7
 
-- :adhesive_bandage: Fixed style of content of `XCard.text` 
+- :adhesive_bandage: Fixed style of content of `XCard.text`
 
 ## 1.2.6
 
-- :boom: Removed all the "unused" parameters `xTheme.getTheme`. They can instead be set by running `.copyWith` on the result (see "breaking changes" in the readme). 
+- :boom: Removed all the "unused" parameters `xTheme.getTheme`. They can instead be set by running `.copyWith` on the result (see "breaking changes" in the readme).
 - :bug: Changed the FontFeature element in the default appbar theme provided by the `xTheme`.
 
 ## 1.2.5
@@ -43,7 +49,7 @@
 - :construction_worker: Add a script to check the version number.
 - :sparkles: Added `XListTile.text` and `XCard.text` to not have to wrap strings with a `Text` widget every time.
 - :recycle: Changed the example to feature `XListTile.text`.
- 
+
 ## 1.2.1
 
 - :bug: The `XCard` issue where the padding was stacked with `xTheme.padding`.
@@ -70,7 +76,7 @@
 
 - :boom: In `XSnackbar`, the field `message` is renamed to `content` to match the naming of other classes.
 - :boom: In `XCard`, the field `subtitle` is renamed to `content` to match the naming of other classes.
-  
+
 - :recycle: Changed the example to match the breaking changes.
 
 ## 1.0.3-dev.1
@@ -91,8 +97,8 @@
 
 ## 1.0.0
 
-- :fire: Deleted uses of the `get` package, because it made XContainers not work with non-get apps. 
-- :fire: Deleted `PhysicalModel` from `XContainer` and `XInkContainer` since the `Material` widget handles the same properties. 
+- :fire: Deleted uses of the `get` package, because it made XContainers not work with non-get apps.
+- :fire: Deleted `PhysicalModel` from `XContainer` and `XInkContainer` since the `Material` widget handles the same properties.
 - :fire: Temporarily got rid of the custom `TextTheme` generation by the `xTheme` object, as it caused issues during theme changes.
 - :zap: Improved generation of a `ThemeData` by the `xTheme` object.
 
@@ -126,7 +132,7 @@
 ## 0.0.3
 
 - :sparkles: Added `XDialog`.
-- :sparkles: Added `XSnackbar`. 
+- :sparkles: Added `XSnackbar`.
 - :zap: Improved some `XTheme` values and added support for `XDialog` and `XSnackbar`.
 - :zap: Improved the example to include XDialog and XSnackbar.
 - :recycle: Changed `xPadding` variables have become static members of `XLayout`.
@@ -142,7 +148,6 @@
 - :sparkles: Added `InkContainer`.
 - :sparkles: Added `XCard`.
 - :sparkles: Added `XTheme` to manage the shared properties.
-
 
 ## How to use
 
