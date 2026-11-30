@@ -1,3 +1,8 @@
+## 1.4.1
+
+- pubspec: remove build number
+- dependencies: constrain `material_ui` version
+
 ## 1.4.0
 
 - dependencies: move to `material_ui` and `sint` instead of `material` and `get`
