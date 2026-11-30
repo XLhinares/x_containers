@@ -101,10 +101,7 @@ update-code () {
     echo "✅ Updated CHANGELOG.md"
 
     # --- 7. Update pubspec.yaml ---
-    YAML_FULL_VERSION=$(grep "^version:" pubspec.yaml | head -1)
-    BUILD_NUMBER=${YAML_FULL_VERSION#*+}
-    NEW_BUILD_NUMBER=$((BUILD_NUMBER + 1))
-    sed -i.bak "s|^version: .*|version: ${VERSION}+${NEW_BUILD_NUMBER}|" pubspec.yaml && rm -f pubspec.yaml.bak
+    sed -i.bak "s|^version: .*|version: ${VERSION}|" pubspec.yaml && rm -f pubspec.yaml.bak
 
     echo "✅ Updated pubspec.yaml"
 }
