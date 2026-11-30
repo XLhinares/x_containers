@@ -1,3 +1,7 @@
+## 1.4.0
+
+- dependencies: move to `material_ui` and `sint` instead of `material` and `get`
+
 ## 1.3.1
 
 - x_button: lint and fix missing `onLongPress` property
