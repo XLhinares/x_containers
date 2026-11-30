@@ -11,7 +11,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  material_ui: any
+  material_ui: ^1.11.1
   sint: ^2.3.0
 dev_dependencies:
   lint: ^2.3.0
