@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:material_ui/material_ui.dart";
 
 /// An example container to contrast with the others
 class ExampleContainer extends StatelessWidget {

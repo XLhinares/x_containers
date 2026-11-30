@@ -1,5 +1,5 @@
-import "package:flutter/material.dart";
-import "package:get/get.dart";
+import "package:material_ui/material_ui.dart";
+import "package:sint/sint.dart";
 import "package:x_containers/x_containers.dart";
 
 import "globals.dart";
@@ -24,11 +24,12 @@ class ExampleApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
-      home: const Home(),
-      theme: lightTheme,
-      darkTheme: darkTheme,
-      themeMode: ThemeMode.dark,
+    return SintApp(
+      initialRoute: "/",
+      sintPages: [SintPage(name: "/", page: () => const Home())],
+      materialTheme: lightTheme,
+      materialDarkTheme: darkTheme,
+      materialThemeMode: ThemeMode.dark,
     );
   }
 }

@@ -1,5 +1,5 @@
-import "package:flutter/material.dart";
-import "package:get/get.dart";
+import "package:material_ui/material_ui.dart";
+import "package:sint/sint.dart";
 import "package:x_containers/x_containers.dart";
 
 /// A preset theme for light mode.
@@ -31,9 +31,9 @@ ThemeData darkTheme = xTheme.getTheme(
 
 /// Toggles between light and dark mode
 void toggleTheme() {
-  if (Get.isDarkMode) {
-    Get.changeThemeMode(ThemeMode.light);
+  if (Sint.isDarkMode) {
+    Sint.changeMaterialThemeMode(ThemeMode.light);
   } else {
-    Get.changeThemeMode(ThemeMode.dark);
+    Sint.changeMaterialThemeMode(ThemeMode.dark);
   }
 }

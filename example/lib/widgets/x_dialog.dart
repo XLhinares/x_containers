@@ -1,5 +1,5 @@
-import "package:flutter/material.dart";
-import "package:get/get.dart";
+import "package:material_ui/material_ui.dart";
+import "package:sint/sint.dart";
 import "package:x_containers/x_containers.dart";
 
 import "../globals.dart";

@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:material_ui/material_ui.dart";
 import "package:x_containers/x_containers.dart";
 
 /// An example for using the [XContainer] widget.
